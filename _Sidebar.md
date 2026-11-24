@@ -5,6 +5,7 @@
 - [项目计划](Project-Plan)
 - [同步与会议](Sync)
 - [常见问题](FAQ)
+- [Wiki 使用指南](Wiki-Guide)
 
 ---
 
